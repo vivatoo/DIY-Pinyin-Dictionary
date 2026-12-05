@@ -1,5 +1,5 @@
 # 静键输入法热词表 · 由 GitHub Actions 自动生成，请勿手工编辑
-# 生成于 2026-12-05 · 核心 200 条 + 轮换 1×70 条
+# 生成于 2026-12-05 · 核心 200 条 + 轮换 2×70 条
 # 格式：拼音(空格分音节)<TAB>词语<TAB>权重
 nei juan	内卷	9000
 tang ping	躺平	8985
@@ -201,73 +201,143 @@ jiang ben zeng xiao	降本增效	6265
 chu quan chu xi	除权除息	6260
 ge ren xin xi bao hu	个人信息保护	6255
 ren xiao	人效	6250
-tan xing gong zuo	弹性工作	7300
-ju jia ban gong	居家办公	7294
-yuan cheng ban gong	远程办公	7288
-zhuan gang	转岗	7282
-diao gang	调岗	7276
-zhi ji	职级	7270
-ren zhi yao qiu	任职要求	7264
-gang wei miao shu	岗位描述	7258
-she zhao	社招	7252
-xiao zhao	校招	7246
-shi xi zheng ming	实习证明	7240
-zhi yuan tian bao	志愿填报	7234
-diao xin	调薪	7228
-zhang xin	涨薪	7222
-jing ye xie yi	竞业协议	7216
-bei diao	背调	7210
-li zhi zheng ming	离职证明	7204
-tan xin	谈薪	7198
-zhong mian	终面	7192
-wang shen	网申	7186
-wu yang yu	无氧阈	7180
-you yang yu	有氧阈	7174
-kang zu	抗阻	7168
-zi zhong xun lian	自重训练	7162
-hu ling	壶铃	7156
-tan li dai	弹力带	7150
-la shen dai	拉伸带	7144
-leng shen	冷身	7138
-yun dong sun shang	运动损伤	7132
-zu gong	足弓	7126
-bian ping zu	扁平足	7120
-xi chao shen	膝超伸	7114
-yuan jian	圆肩	7108
-guo min yuan	过敏原	7102
-da han	打鼾	7096
-zheng nian	正念	7090
-su xing	塑形	7084
-ti jian bao gao	体检报告	7078
-kong fu xue tang	空腹血糖	7072
-jing xi xin lv	静息心率	7066
-pi zhi chun	皮质醇	7060
-ru shui kun nan	入睡困难	7054
-shen shui	深睡	7048
-kang fu xun lian	康复训练	7042
-pao mo zhou	泡沫轴	7036
-jin mo	筋膜	7030
-he xin li liang	核心力量	7024
-li liang xun lian	力量训练	7018
-nei zang zhi fang	内脏脂肪	7012
-xue tang fu he	血糖负荷	7006
-you li tang	游离糖	7000
-yi sheng yuan	益生元	6994
-you zhi dan bai	优质蛋白	6988
-qu shi xian	趋势线	6982
-si cha	死叉	6976
-long hu bang	龙虎榜	6970
-nan xiang	南向	6964
-bei xiang	北向	6958
-tie quan	贴权	6952
-tian quan	填权	6946
-yi ji bao	一季报	6940
-di yan	递延	6934
-zi ben kai zhi	资本开支	6928
-jing li lv	净利率	6922
-fen hong lv	分红率	6916
-shi xiao lv	市销率	6910
-qing xu mian	情绪面	6904
-zi jin mian	资金面	6898
-ji shu mian	技术面	6892
-fang liang tu po	放量突破	6886
+suo liang fan tan	缩量反弹	7300
+ya li wei	压力位	7294
+zhi cheng wei	支撑位	7288
+hui cai	回踩	7282
+po wei	破位	7276
+piao xi	票息	7270
+sheng shui	升水	7264
+tie shui	贴水	7258
+dao qi ri	到期日	7252
+xing quan jia	行权价	7246
+ding tou	定投	7240
+jia cang	加仓	7234
+zhi ying	止盈	7228
+da ban	打板	7222
+cheng tou	城投	7216
+cai zheng chi zi	财政赤字	7210
+xin dai mai chong	信贷脉冲	7204
+kai gong lv	开工率	7198
+feng xian pian hao	风险偏好	7192
+qi xian yi jia	期限溢价	7186
+shi ji li lv	实际利率	7180
+ming yi li lv	名义利率	7174
+he xin tong zhang	核心通胀	7168
+chu qing	初请	7162
+dian zhen tu	点阵图	7156
+po sun lv	破损率	7150
+ke su	客诉	7144
+da yang dan	打样单	7138
+lin qi	临期	7132
+wei huo	尾货	7126
+xin pin qi	新品期	7120
+fu gou quan	复购券	7114
+hui yuan ri	会员日	7108
+quan bao	券包	7102
+li jian	立减	7096
+guo bu	国补	7090
+ding jin peng zhang	定金膨胀	7084
+wei kuan	尾款	7078
+man jian	满减	7072
+ding jia ce lve	定价策略	7066
+jing pin fen xi	竞品分析	7060
+jing pin	竞品	7054
+zhang wei ci	长尾词	7048
+sou suo ci	搜索词	7042
+pin pai ci	品牌词	7036
+su cai ku	素材库	7030
+tou chan bi	投产比	7024
+zhuan hua cheng ben	转化成本	7018
+bao guang liang	曝光量	7012
+bo fang liang	播放量	7006
+wan bo lv	完播率	7000
+geng xin pin lv	更新频率	6994
+dan mu	弹幕	6988
+ping lun qu	评论区	6982
+diao fen	掉粉	6976
+zhang fen	涨粉	6970
+qi hao	起号	6964
+zhan wai	站外	6958
+zhan nei xin	站内信	6952
+ping tai yong jin	平台佣金	6946
+gua che	挂车	6940
+zhi bo jian	直播间	6934
+luo di ye	落地页	6928
+xuan pin hui	选品会	6922
+dong xiao lv	动销率	6916
+diu jian	丢件	6910
+tuo tou	妥投	6904
+mian dan	面单	6898
+tou cheng	头程	6892
+wei cheng	尾程	6886
+tan xing gong zuo	弹性工作	7100
+ju jia ban gong	居家办公	7094
+yuan cheng ban gong	远程办公	7088
+zhuan gang	转岗	7082
+diao gang	调岗	7076
+zhi ji	职级	7070
+ren zhi yao qiu	任职要求	7064
+gang wei miao shu	岗位描述	7058
+she zhao	社招	7052
+xiao zhao	校招	7046
+shi xi zheng ming	实习证明	7040
+zhi yuan tian bao	志愿填报	7034
+diao xin	调薪	7028
+zhang xin	涨薪	7022
+jing ye xie yi	竞业协议	7016
+bei diao	背调	7010
+li zhi zheng ming	离职证明	7004
+tan xin	谈薪	6998
+zhong mian	终面	6992
+wang shen	网申	6986
+wu yang yu	无氧阈	6980
+you yang yu	有氧阈	6974
+kang zu	抗阻	6968
+zi zhong xun lian	自重训练	6962
+hu ling	壶铃	6956
+tan li dai	弹力带	6950
+la shen dai	拉伸带	6944
+leng shen	冷身	6938
+yun dong sun shang	运动损伤	6932
+zu gong	足弓	6926
+bian ping zu	扁平足	6920
+xi chao shen	膝超伸	6914
+yuan jian	圆肩	6908
+guo min yuan	过敏原	6902
+da han	打鼾	6896
+zheng nian	正念	6890
+su xing	塑形	6884
+ti jian bao gao	体检报告	6878
+kong fu xue tang	空腹血糖	6872
+jing xi xin lv	静息心率	6866
+pi zhi chun	皮质醇	6860
+ru shui kun nan	入睡困难	6854
+shen shui	深睡	6848
+kang fu xun lian	康复训练	6842
+pao mo zhou	泡沫轴	6836
+jin mo	筋膜	6830
+he xin li liang	核心力量	6824
+li liang xun lian	力量训练	6818
+nei zang zhi fang	内脏脂肪	6812
+xue tang fu he	血糖负荷	6806
+you li tang	游离糖	6800
+yi sheng yuan	益生元	6794
+you zhi dan bai	优质蛋白	6788
+qu shi xian	趋势线	6782
+si cha	死叉	6776
+long hu bang	龙虎榜	6770
+nan xiang	南向	6764
+bei xiang	北向	6758
+tie quan	贴权	6752
+tian quan	填权	6746
+yi ji bao	一季报	6740
+di yan	递延	6734
+zi ben kai zhi	资本开支	6728
+jing li lv	净利率	6722
+fen hong lv	分红率	6716
+shi xiao lv	市销率	6710
+qing xu mian	情绪面	6704
+zi jin mian	资金面	6698
+ji shu mian	技术面	6692
+fang liang tu po	放量突破	6686
