@@ -1,0 +1,273 @@
+# 静键输入法热词表 · 由 GitHub Actions 自动生成，请勿手工编辑
+# 生成于 2026-12-05 · 核心 200 条 + 轮换 1×70 条
+# 格式：拼音(空格分音节)<TAB>词语<TAB>权重
+nei juan	内卷	9000
+tang ping	躺平	8985
+bai lan	摆烂	8970
+mo yu	摸鱼	8955
+po fang	破防	8940
+da zi	搭子	8925
+she kong	社恐	8910
+she niu	社牛	8895
+xian yan bao	显眼包	8880
+qing xu jia zhi	情绪价值	8865
+song chi gan	松弛感	8850
+dun gan li	钝感力	8835
+chen jin shi	沉浸式	8820
+dian zi zha cai	电子榨菜	8805
+dian zi mu yu	电子木鱼	8790
+te zhong bing lv you	特种兵旅游	8775
+fan xiang lv you	反向旅游	8760
+cheng shi man bu	城市漫步	8745
+duo ba an chuan da	多巴胺穿搭	8730
+mei la de	美拉德	8715
+lao qian feng	老钱风	8700
+jing she feng	静奢风	8685
+fen wei gan	氛围感	8670
+chu pian	出片	8655
+tan dian	探店	8640
+pin dan	拼单	8595
+wei kuan ren	尾款人	8580
+duo shou	剁手	8565
+chi tu	吃土	8550
+da gong ren	打工人	8535
+niu ma	牛马	8520
+xiao zhen zuo ti jia	小镇做题家	8505
+kong yi ji chang shan	孔乙己长衫	8490
+kao bian	考编	8460
+kao gong	考公	8445
+san zhi yi fu	三支一扶	8415
+ling huo jiu ye	灵活就业	8400
+xie gang qing nian	斜杠青年	8385
+shu zi you min	数字游民	8370
+wei lu zhu cha	围炉煮茶	8355
+fei pan	飞盘	8340
+lu chong	陆冲	8325
+min su	民宿	8280
+kang yang	康养	8265
+yan xue	研学	8250
+qin zi you	亲子游	8235
+bi lei	避雷	8220
+cai lei	踩雷	8205
+zhen xiang	真香	8190
+jue jue zi	绝绝子	8160
+xiao bu huo le	笑不活了	8145
+she si	社死	8130
+fa feng wen xue	发疯文学	8115
+fei hua wen xue	废话文学	8100
+sui sui nian	碎碎念	8085
+dai can	代餐	8040
+er ci yuan	二次元	8025
+shou ban	手办	7995
+mang he	盲盒	7980
+chao wan	潮玩	7965
+fan quan	饭圈	7920
+ta fang	塌房	7905
+er chuang	二创	7860
+gui chu	鬼畜	7845
+re sou	热搜	7815
+bao kuan	爆款	7800
+po quan	破圈	7785
+chu quan	出圈	7770
+fan che	翻车	7755
+xi bai	洗白	7740
+ren she	人设	7725
+ju ben sha	剧本杀	7710
+mi shi tao tuo	密室逃脱	7695
+da zi wen hua	搭子文化	7680
+xian yan bao xiao ying	显眼包效应	7665
+fan xiang xiao fei	反向消费	7650
+xiao fei jiang ji	消费降级	7635
+jing zhi qiong	精致穷	7620
+ji jian sheng huo	极简生活	7590
+duan she li	断舍离	7575
+dun huo	囤货	7560
+zao ba	早八	7545
+tong qin	通勤	7530
+yi shi gan	仪式感	7500
+nei hao	内耗	7500
+da mo xing	大模型	7500
+xiao que xing	小确幸	7500
+dang niu zuo ma	当牛做马	7500
+qing xu wen ding	情绪稳定	7500
+fen wei gan la man	氛围感拉满	7500
+zhi yu shi ke	治愈时刻	7500
+zhi yu xi	治愈系	7500
+shuai guo	甩锅	7500
+hua da bing	画大饼	7500
+bei guo	背锅	7500
+cui pi qing nian	脆皮青年	7500
+xiao mo xing	小模型	7485
+kai yuan mo xing	开源模型	7470
+bi yuan mo xing	闭源模型	7455
+ji chu mo xing	基础模型	7440
+duo mo tai	多模态	7425
+zhi neng ti	智能体	7410
+ju shen zhi neng	具身智能	7395
+shi jie mo xing	世界模型	7380
+jian zhi	剪枝	7320
+ti shi ci	提示词	7305
+suan li	算力	7260
+guang ke ji	光刻机	7230
+xian jin zhi cheng	先进制程	7215
+jing yuan	晶圆	7185
+liu pian	流片	7170
+liang lv	良率	7155
+cun chu xin pian	存储芯片	7140
+gu tai ying pan	固态硬盘	7125
+bian yuan ji suan	边缘计算	7080
+ye leng	液冷	7050
+feng leng	风冷	7035
+suan li zhong xin	算力中心	7005
+fu pan	复盘	7000
+liang zi ji suan	量子计算	6990
+liang zi bi te	量子比特	6975
+wei xing hu lian wang	卫星互联网	6960
+di kong jing ji	低空经济	6945
+fu neng	赋能	6940
+ji guang lei da	激光雷达	6915
+zi dong jia shi	自动驾驶	6900
+zhi neng zuo cang	智能座舱	6885
+si yu	私域	6880
+che gui ji	车规级	6870
+gong yu	公域	6865
+yu kong zhi qi	域控制器	6855
+xian kong di pan	线控底盘	6840
+lie bian	裂变	6835
+gu tai dian chi	固态电池	6825
+zhuan hua lv	转化率	6820
+huan dian	换电	6810
+fu gou	复购	6805
+zeng cheng	增程	6795
+ke dan jia	客单价	6790
+cha hun	插混	6780
+chun dian	纯电	6765
+jing li	净利	6760
+re guan li	热管理	6750
+ku cun zhou zhuan	库存周转	6745
+zhi neng jia ju	智能家居	6735
+dong xiao	动销	6730
+wu lian wang	物联网	6720
+xuan pin	选品	6700
+ce kuan	测款	6685
+zhi bo dai huo	直播带货	6670
+huo jia dian shang	货架电商	6655
+xing qu dian shang	兴趣电商	6640
+nei rong chang	内容场	6625
+di gui wei xing	低轨卫星	6615
+quan yu jing ying	全域经营	6610
+shu zi luan sheng	数字孪生	6585
+yuan yu zhou	元宇宙	6570
+keng wei fei	坑位费	6565
+xu ni xian shi	虚拟现实	6555
+tou liu	投流	6550
+zeng qiang xian shi	增强现实	6540
+hun he xian shi	混合现实	6525
+kong jian ji suan	空间计算	6510
+mai dian	埋点	6505
+yu yin he cheng	语音合成	6495
+si xin	私信	6490
+tu xiang shi bie	图像识别	6480
+suo biao	缩表	6470
+ren lian shi bie	人脸识别	6465
+kuo biao	扩表	6455
+sheng wu shi bie	生物识别	6450
+tui huo lv	退货率	6445
+ni hui gou	逆回购	6440
+yin si ji suan	隐私计算	6435
+liang hua jiao yi	量化交易	6425
+lian bang xue xi	联邦学习	6420
+cha fen yin si	差分隐私	6405
+fu gou lv	复购率	6400
+da xin	打新	6395
+ling xin ren	零信任	6390
+bei ji xing zhi biao	北极星指标	6385
+bei xiang zi jin	北向资金	6380
+nan xiang zi jin	南向资金	6365
+fu pan hui	复盘会	6355
+gang gu tong	港股通	6350
+le suo ruan jian	勒索软件	6345
+la qi	拉齐	6340
+hu shen gang tong	沪深港通	6335
+diao yu wang zhan	钓鱼网站	6330
+ke li du	颗粒度	6325
+zhu ce zhi	注册制	6320
+zhuang ku	撞库	6315
+ling ri lou dong	零日漏洞	6300
+zu he quan	组合拳	6295
+zhong tai	中台	6280
+shu ju he gui	数据合规	6270
+jiang ben zeng xiao	降本增效	6265
+chu quan chu xi	除权除息	6260
+ge ren xin xi bao hu	个人信息保护	6255
+ren xiao	人效	6250
+tan xing gong zuo	弹性工作	7300
+ju jia ban gong	居家办公	7294
+yuan cheng ban gong	远程办公	7288
+zhuan gang	转岗	7282
+diao gang	调岗	7276
+zhi ji	职级	7270
+ren zhi yao qiu	任职要求	7264
+gang wei miao shu	岗位描述	7258
+she zhao	社招	7252
+xiao zhao	校招	7246
+shi xi zheng ming	实习证明	7240
+zhi yuan tian bao	志愿填报	7234
+diao xin	调薪	7228
+zhang xin	涨薪	7222
+jing ye xie yi	竞业协议	7216
+bei diao	背调	7210
+li zhi zheng ming	离职证明	7204
+tan xin	谈薪	7198
+zhong mian	终面	7192
+wang shen	网申	7186
+wu yang yu	无氧阈	7180
+you yang yu	有氧阈	7174
+kang zu	抗阻	7168
+zi zhong xun lian	自重训练	7162
+hu ling	壶铃	7156
+tan li dai	弹力带	7150
+la shen dai	拉伸带	7144
+leng shen	冷身	7138
+yun dong sun shang	运动损伤	7132
+zu gong	足弓	7126
+bian ping zu	扁平足	7120
+xi chao shen	膝超伸	7114
+yuan jian	圆肩	7108
+guo min yuan	过敏原	7102
+da han	打鼾	7096
+zheng nian	正念	7090
+su xing	塑形	7084
+ti jian bao gao	体检报告	7078
+kong fu xue tang	空腹血糖	7072
+jing xi xin lv	静息心率	7066
+pi zhi chun	皮质醇	7060
+ru shui kun nan	入睡困难	7054
+shen shui	深睡	7048
+kang fu xun lian	康复训练	7042
+pao mo zhou	泡沫轴	7036
+jin mo	筋膜	7030
+he xin li liang	核心力量	7024
+li liang xun lian	力量训练	7018
+nei zang zhi fang	内脏脂肪	7012
+xue tang fu he	血糖负荷	7006
+you li tang	游离糖	7000
+yi sheng yuan	益生元	6994
+you zhi dan bai	优质蛋白	6988
+qu shi xian	趋势线	6982
+si cha	死叉	6976
+long hu bang	龙虎榜	6970
+nan xiang	南向	6964
+bei xiang	北向	6958
+tie quan	贴权	6952
+tian quan	填权	6946
+yi ji bao	一季报	6940
+di yan	递延	6934
+zi ben kai zhi	资本开支	6928
+jing li lv	净利率	6922
+fen hong lv	分红率	6916
+shi xiao lv	市销率	6910
+qing xu mian	情绪面	6904
+zi jin mian	资金面	6898
+ji shu mian	技术面	6892
+fang liang tu po	放量突破	6886
