@@ -1,5 +1,5 @@
 # 静键输入法热词表 · 由 GitHub Actions 自动生成，请勿手工编辑
-# 生成于 2026-12-05 · 核心 200 条 + 轮换 2×70 条
+# 生成于 2026-12-15 · 核心 200 条 + 轮换 3×70 条
 # 格式：拼音(空格分音节)<TAB>词语<TAB>权重
 nei juan	内卷	9000
 tang ping	躺平	8985
@@ -201,143 +201,213 @@ jiang ben zeng xiao	降本增效	6265
 chu quan chu xi	除权除息	6260
 ge ren xin xi bao hu	个人信息保护	6255
 ren xiao	人效	6250
-suo liang fan tan	缩量反弹	7300
-ya li wei	压力位	7294
-zhi cheng wei	支撑位	7288
-hui cai	回踩	7282
-po wei	破位	7276
-piao xi	票息	7270
-sheng shui	升水	7264
-tie shui	贴水	7258
-dao qi ri	到期日	7252
-xing quan jia	行权价	7246
-ding tou	定投	7240
-jia cang	加仓	7234
-zhi ying	止盈	7228
-da ban	打板	7222
-cheng tou	城投	7216
-cai zheng chi zi	财政赤字	7210
-xin dai mai chong	信贷脉冲	7204
-kai gong lv	开工率	7198
-feng xian pian hao	风险偏好	7192
-qi xian yi jia	期限溢价	7186
-shi ji li lv	实际利率	7180
-ming yi li lv	名义利率	7174
-he xin tong zhang	核心通胀	7168
-chu qing	初请	7162
-dian zhen tu	点阵图	7156
-po sun lv	破损率	7150
-ke su	客诉	7144
-da yang dan	打样单	7138
-lin qi	临期	7132
-wei huo	尾货	7126
-xin pin qi	新品期	7120
-fu gou quan	复购券	7114
-hui yuan ri	会员日	7108
-quan bao	券包	7102
-li jian	立减	7096
-guo bu	国补	7090
-ding jin peng zhang	定金膨胀	7084
-wei kuan	尾款	7078
-man jian	满减	7072
-ding jia ce lve	定价策略	7066
-jing pin fen xi	竞品分析	7060
-jing pin	竞品	7054
-zhang wei ci	长尾词	7048
-sou suo ci	搜索词	7042
-pin pai ci	品牌词	7036
-su cai ku	素材库	7030
-tou chan bi	投产比	7024
-zhuan hua cheng ben	转化成本	7018
-bao guang liang	曝光量	7012
-bo fang liang	播放量	7006
-wan bo lv	完播率	7000
-geng xin pin lv	更新频率	6994
-dan mu	弹幕	6988
-ping lun qu	评论区	6982
-diao fen	掉粉	6976
-zhang fen	涨粉	6970
-qi hao	起号	6964
-zhan wai	站外	6958
-zhan nei xin	站内信	6952
-ping tai yong jin	平台佣金	6946
-gua che	挂车	6940
-zhi bo jian	直播间	6934
-luo di ye	落地页	6928
-xuan pin hui	选品会	6922
-dong xiao lv	动销率	6916
-diu jian	丢件	6910
-tuo tou	妥投	6904
-mian dan	面单	6898
-tou cheng	头程	6892
-wei cheng	尾程	6886
-tan xing gong zuo	弹性工作	7100
-ju jia ban gong	居家办公	7094
-yuan cheng ban gong	远程办公	7088
-zhuan gang	转岗	7082
-diao gang	调岗	7076
-zhi ji	职级	7070
-ren zhi yao qiu	任职要求	7064
-gang wei miao shu	岗位描述	7058
-she zhao	社招	7052
-xiao zhao	校招	7046
-shi xi zheng ming	实习证明	7040
-zhi yuan tian bao	志愿填报	7034
-diao xin	调薪	7028
-zhang xin	涨薪	7022
-jing ye xie yi	竞业协议	7016
-bei diao	背调	7010
-li zhi zheng ming	离职证明	7004
-tan xin	谈薪	6998
-zhong mian	终面	6992
-wang shen	网申	6986
-wu yang yu	无氧阈	6980
-you yang yu	有氧阈	6974
-kang zu	抗阻	6968
-zi zhong xun lian	自重训练	6962
-hu ling	壶铃	6956
-tan li dai	弹力带	6950
-la shen dai	拉伸带	6944
-leng shen	冷身	6938
-yun dong sun shang	运动损伤	6932
-zu gong	足弓	6926
-bian ping zu	扁平足	6920
-xi chao shen	膝超伸	6914
-yuan jian	圆肩	6908
-guo min yuan	过敏原	6902
-da han	打鼾	6896
-zheng nian	正念	6890
-su xing	塑形	6884
-ti jian bao gao	体检报告	6878
-kong fu xue tang	空腹血糖	6872
-jing xi xin lv	静息心率	6866
-pi zhi chun	皮质醇	6860
-ru shui kun nan	入睡困难	6854
-shen shui	深睡	6848
-kang fu xun lian	康复训练	6842
-pao mo zhou	泡沫轴	6836
-jin mo	筋膜	6830
-he xin li liang	核心力量	6824
-li liang xun lian	力量训练	6818
-nei zang zhi fang	内脏脂肪	6812
-xue tang fu he	血糖负荷	6806
-you li tang	游离糖	6800
-yi sheng yuan	益生元	6794
-you zhi dan bai	优质蛋白	6788
-qu shi xian	趋势线	6782
-si cha	死叉	6776
-long hu bang	龙虎榜	6770
-nan xiang	南向	6764
-bei xiang	北向	6758
-tie quan	贴权	6752
-tian quan	填权	6746
-yi ji bao	一季报	6740
-di yan	递延	6734
-zi ben kai zhi	资本开支	6728
-jing li lv	净利率	6722
-fen hong lv	分红率	6716
-shi xiao lv	市销率	6710
-qing xu mian	情绪面	6704
-zi jin mian	资金面	6698
-ji shu mian	技术面	6692
-fang liang tu po	放量突破	6686
+bao dan	爆单	7300
+hui yuan ti xi	会员体系	7294
+ke qun	客群	7288
+shen tou lv	渗透率	7282
+yue huo	月活	7276
+ri huo	日活	7270
+huo yue du	活跃度	7264
+liu cun lv	留存率	7258
+yong hu hua xiang	用户画像	7252
+la tong	拉通	7246
+gui yin	归因	7240
+dui biao	对标	7234
+qi liang	起量	7228
+pu liang	铺量	7222
+hui du fa bu	灰度发布	7216
+yan shou biao zhun	验收标准	7210
+jiao fu wu	交付物	7204
+hui bao xian	汇报线	7198
+xu qiu chi	需求池	7192
+shuang zhou hui	双周会	7186
+zhan hui	站会	7180
+lun zhi	轮值	7174
+dou di fang an	兜底方案	7168
+sheng chan huan jing	生产环境	7162
+yu fa	预发	7156
+hui gui ce shi	回归测试	7150
+mao yan ce shi	冒烟测试	7144
+ban ben die dai	版本迭代	7138
+ji shu ping shen	技术评审	7132
+da lian	打脸	7126
+nian yu	鲶鱼	7120
+zhong deng	中登	7114
+xiao deng	小登	7108
+lao deng	老登	7102
+wu tong	无痛	7096
+duan ya shi	断崖式	7090
+jia xing qin mi	假性亲密	7084
+zi wo gan dong	自我感动	7078
+jing shen nei hao	精神内耗	7072
+she jiao dian liang	社交电量	7066
+she jiao huo bi	社交货币	7060
+tuan jian	团建	7054
+ye pao	夜跑	7048
+su xi	溯溪	7042
+jiang ban	桨板	7036
+wei xun	微醺	7030
+lu ren gan	路人感	7024
+ban wei	班味	7018
+dian zi gui mi	电子闺蜜	7012
+dian zi chong wu	电子宠物	7006
+yun jian gong	云监工	7000
+yun bao chang	云包场	6994
+xia tou	下头	6988
+sha diao	沙雕	6982
+fan hei	反黑	6976
+kong ping	控评	6970
+da tou	打投	6964
+ke jin	氪金	6958
+chou ka	抽卡	6952
+niu dan	扭蛋	6946
+tong bao	痛包	6940
+fan ju	番剧	6934
+zhui fan	追番	6928
+bu fan	补番	6922
+ming chang mian	名场面	6916
+geng tu	梗图	6910
+zao geng	造梗	6904
+wan geng	玩梗	6898
+la cai	拉踩	6892
+zheng huo	整活	6886
+suo liang fan tan	缩量反弹	7100
+ya li wei	压力位	7094
+zhi cheng wei	支撑位	7088
+hui cai	回踩	7082
+po wei	破位	7076
+piao xi	票息	7070
+sheng shui	升水	7064
+tie shui	贴水	7058
+dao qi ri	到期日	7052
+xing quan jia	行权价	7046
+ding tou	定投	7040
+jia cang	加仓	7034
+zhi ying	止盈	7028
+da ban	打板	7022
+cheng tou	城投	7016
+cai zheng chi zi	财政赤字	7010
+xin dai mai chong	信贷脉冲	7004
+kai gong lv	开工率	6998
+feng xian pian hao	风险偏好	6992
+qi xian yi jia	期限溢价	6986
+shi ji li lv	实际利率	6980
+ming yi li lv	名义利率	6974
+he xin tong zhang	核心通胀	6968
+chu qing	初请	6962
+dian zhen tu	点阵图	6956
+po sun lv	破损率	6950
+ke su	客诉	6944
+da yang dan	打样单	6938
+lin qi	临期	6932
+wei huo	尾货	6926
+xin pin qi	新品期	6920
+fu gou quan	复购券	6914
+hui yuan ri	会员日	6908
+quan bao	券包	6902
+li jian	立减	6896
+guo bu	国补	6890
+ding jin peng zhang	定金膨胀	6884
+wei kuan	尾款	6878
+man jian	满减	6872
+ding jia ce lve	定价策略	6866
+jing pin fen xi	竞品分析	6860
+jing pin	竞品	6854
+zhang wei ci	长尾词	6848
+sou suo ci	搜索词	6842
+pin pai ci	品牌词	6836
+su cai ku	素材库	6830
+tou chan bi	投产比	6824
+zhuan hua cheng ben	转化成本	6818
+bao guang liang	曝光量	6812
+bo fang liang	播放量	6806
+wan bo lv	完播率	6800
+geng xin pin lv	更新频率	6794
+dan mu	弹幕	6788
+ping lun qu	评论区	6782
+diao fen	掉粉	6776
+zhang fen	涨粉	6770
+qi hao	起号	6764
+zhan wai	站外	6758
+zhan nei xin	站内信	6752
+ping tai yong jin	平台佣金	6746
+gua che	挂车	6740
+zhi bo jian	直播间	6734
+luo di ye	落地页	6728
+xuan pin hui	选品会	6722
+dong xiao lv	动销率	6716
+diu jian	丢件	6710
+tuo tou	妥投	6704
+mian dan	面单	6698
+tou cheng	头程	6692
+wei cheng	尾程	6686
+tan xing gong zuo	弹性工作	6900
+ju jia ban gong	居家办公	6894
+yuan cheng ban gong	远程办公	6888
+zhuan gang	转岗	6882
+diao gang	调岗	6876
+zhi ji	职级	6870
+ren zhi yao qiu	任职要求	6864
+gang wei miao shu	岗位描述	6858
+she zhao	社招	6852
+xiao zhao	校招	6846
+shi xi zheng ming	实习证明	6840
+zhi yuan tian bao	志愿填报	6834
+diao xin	调薪	6828
+zhang xin	涨薪	6822
+jing ye xie yi	竞业协议	6816
+bei diao	背调	6810
+li zhi zheng ming	离职证明	6804
+tan xin	谈薪	6798
+zhong mian	终面	6792
+wang shen	网申	6786
+wu yang yu	无氧阈	6780
+you yang yu	有氧阈	6774
+kang zu	抗阻	6768
+zi zhong xun lian	自重训练	6762
+hu ling	壶铃	6756
+tan li dai	弹力带	6750
+la shen dai	拉伸带	6744
+leng shen	冷身	6738
+yun dong sun shang	运动损伤	6732
+zu gong	足弓	6726
+bian ping zu	扁平足	6720
+xi chao shen	膝超伸	6714
+yuan jian	圆肩	6708
+guo min yuan	过敏原	6702
+da han	打鼾	6696
+zheng nian	正念	6690
+su xing	塑形	6684
+ti jian bao gao	体检报告	6678
+kong fu xue tang	空腹血糖	6672
+jing xi xin lv	静息心率	6666
+pi zhi chun	皮质醇	6660
+ru shui kun nan	入睡困难	6654
+shen shui	深睡	6648
+kang fu xun lian	康复训练	6642
+pao mo zhou	泡沫轴	6636
+jin mo	筋膜	6630
+he xin li liang	核心力量	6624
+li liang xun lian	力量训练	6618
+nei zang zhi fang	内脏脂肪	6612
+xue tang fu he	血糖负荷	6606
+you li tang	游离糖	6600
+yi sheng yuan	益生元	6594
+you zhi dan bai	优质蛋白	6588
+qu shi xian	趋势线	6582
+si cha	死叉	6576
+long hu bang	龙虎榜	6570
+nan xiang	南向	6564
+bei xiang	北向	6558
+tie quan	贴权	6552
+tian quan	填权	6546
+yi ji bao	一季报	6540
+di yan	递延	6534
+zi ben kai zhi	资本开支	6528
+jing li lv	净利率	6522
+fen hong lv	分红率	6516
+shi xiao lv	市销率	6510
+qing xu mian	情绪面	6504
+zi jin mian	资金面	6498
+ji shu mian	技术面	6492
+fang liang tu po	放量突破	6486
